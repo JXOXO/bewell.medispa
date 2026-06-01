@@ -13,6 +13,7 @@ import {
   Instagram,
 } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
+import Navbar from "@/components/navbar";
 
 const SERVICE_ICONS: Record<string, React.ElementType> = {
   naturopathic: Leaf,
@@ -38,7 +39,7 @@ const itemVariants = {
 };
 
 export default function Home() {
-  const { locale, setLocale, t } = useLanguage();
+  const { locale, t } = useLanguage();
   const [activeServiceId, setActiveServiceId] = useState(t.services[0].id);
 
   const activeService = t.services.find((s) => s.id === activeServiceId) ?? t.services[0];
@@ -51,49 +52,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background font-sans text-foreground selection:bg-primary/20">
 
-      {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-5 md:px-12 flex justify-between items-center bg-background/80 backdrop-blur-md border-b border-border/40">
-        <div className="font-serif text-2xl tracking-tight text-foreground">
-          Wellness Shop
-        </div>
-        <div className="flex items-center gap-6">
-          <div className="hidden md:flex gap-8 text-sm uppercase tracking-widest text-foreground drop-shadow-sm">
-            <Link href="#about" className="hover:text-primary transition-colors">{t.nav.about}</Link>
-            <Link href="#services" className="hover:text-primary transition-colors">{t.nav.services}</Link>
-            <Link href="#pricing" className="hover:text-primary transition-colors">{t.nav.pricing}</Link>
-            <Link href="#contact" className="hover:text-primary transition-colors">{t.nav.contact}</Link>
-          </div>
-
-          {/* Language Toggle */}
-          <div
-            className="flex items-center rounded-full border border-foreground/20 overflow-hidden text-xs uppercase tracking-widest bg-background/60 backdrop-blur-sm"
-            data-testid="language-toggle"
-          >
-            <button
-              onClick={() => setLocale("en")}
-              data-testid="button-lang-en"
-              className={`px-3 py-1.5 transition-colors duration-200 ${
-                locale === "en"
-                  ? "bg-primary text-primary-foreground"
-                  : "text-foreground/60 hover:text-foreground"
-              }`}
-            >
-              EN
-            </button>
-            <button
-              onClick={() => setLocale("fr")}
-              data-testid="button-lang-fr"
-              className={`px-3 py-1.5 transition-colors duration-200 ${
-                locale === "fr"
-                  ? "bg-primary text-primary-foreground"
-                  : "text-foreground/60 hover:text-foreground"
-              }`}
-            >
-              FR
-            </button>
-          </div>
-        </div>
-      </nav>
+      <Navbar />
 
       {/* Hero */}
       <section className="relative h-screen flex items-end pb-24 md:pb-32 px-6 md:px-12 pt-32">

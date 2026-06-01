@@ -5,10 +5,12 @@ export type Locale = "en" | "fr";
 export const translations = {
   en: {
     nav: {
+      home: "Home",
+      gallery: "Gallery",
       about: "About",
       services: "Services",
-      pricing: "Pricing",
       contact: "Contact",
+      book: "Book Now",
     },
     hero: {
       heading1: "A sanctuary for your",
@@ -38,12 +40,82 @@ export const translations = {
       button: "Schedule Visit",
     },
     footer: "All rights reserved.",
+    pages: {
+      gallery: {
+        hero: "Gallery",
+        sub: "A glimpse into your sanctuary — spaces crafted for stillness, beauty, and renewal.",
+        categories: ["All", "Naturopathic", "Hair Care", "Massage", "Skin Care", "Laser", "Nails"],
+      },
+      about: {
+        hero: "Our Story",
+        heroSub: "A space born from passion, built on care.",
+        storyEyebrow: "Who we are",
+        storyHeading: "Be Well with Inas",
+        storyBody: "Be Well with Inas Medi-Spa was born out of a deep belief that true wellness is holistic — it touches the body, the mind, and the spirit. Founded by Inas Alshanaa, a certified naturopath, the spa is a place where modern techniques and natural wisdom come together in perfect harmony.",
+        inasBio: "Inas, the passionate owner and lead practitioner, holds a certification in naturopathy and brings three years of dedicated practice to every client she serves. Her philosophy is simple: listen deeply, treat with intention, and celebrate every step of the wellness journey.",
+        instagramLabel: "Follow Inas",
+        valuesHeading: "What guides us",
+        values: [
+          { title: "Holistic care", body: "We treat the whole person, not just the symptom. Every service is thoughtfully designed to nurture body, mind, and spirit." },
+          { title: "Natural first", body: "Rooted in naturopathic principles, we prioritize gentle, natural approaches to health and beauty." },
+          { title: "Personalized touch", body: "No two clients are alike. We take time to understand your unique needs and craft experiences accordingly." },
+          { title: "A space of calm", body: "From the moment you walk in, the environment is designed to help you exhale, let go, and simply be." },
+        ],
+        missionEyebrow: "Our mission",
+        missionQuote: "To help every client feel at home in their own skin — radiant, restored, and deeply well.",
+      },
+      contact: {
+        hero: "Get in Touch",
+        heroSub: "We'd love to hear from you. Reach out and we'll get back to you shortly.",
+        infoHeading: "Find us",
+        address: "Montreal, QC, Canada",
+        phone: "To be added",
+        email: "To be added",
+        hoursHeading: "Hours",
+        hours: [
+          { day: "Monday – Friday", time: "9:00 AM – 7:00 PM" },
+          { day: "Saturday", time: "9:00 AM – 5:00 PM" },
+          { day: "Sunday", time: "Closed" },
+        ],
+        formHeading: "Send a message",
+        fields: {
+          name: "Full name",
+          email: "Email address",
+          phone: "Phone number",
+          message: "Your message",
+          submit: "Send message",
+        },
+        success: "Thank you! We'll be in touch soon.",
+        followUs: "Follow us",
+      },
+      book: {
+        hero: "Book an Appointment",
+        heroSub: "Choose your service and we'll confirm your appointment within 24 hours.",
+        fields: {
+          name: "Full name",
+          email: "Email address",
+          phone: "Phone number",
+          service: "Preferred service",
+          servicePlaceholder: "Select a service",
+          date: "Preferred date",
+          time: "Preferred time",
+          timePlaceholder: "Select a time",
+          message: "Additional notes (optional)",
+          submit: "Request appointment",
+        },
+        timeSlots: ["9:00 AM", "10:00 AM", "11:00 AM", "12:00 PM", "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM", "6:00 PM"],
+        success: {
+          heading: "Request received!",
+          body: "Thank you for booking with us. We'll confirm your appointment by phone or email within 24 hours.",
+          again: "Book another",
+        },
+      },
+    },
     services: [
       {
         id: "naturopathic",
         title: "Naturopathic Care",
-        description:
-          "Experience the holistic approach to wellness with our naturopathic services, where personalized care and natural remedies combine to promote your overall health and well-being.",
+        description: "Experience the holistic approach to wellness with our naturopathic services, where personalized care and natural remedies combine to promote your overall health and well-being.",
         startingFrom: "$75",
         bio: {
           text: "Inas, the passionate owner of Be Well with Inas Medi-Spa, is a dedicated certified naturopath with three years of experience. She finds joy in assisting people on their wellness journey. Her heartfelt commitment to promoting holistic health and well-being is evident in every session.",
@@ -62,8 +134,7 @@ export const translations = {
       {
         id: "haircare",
         title: "Hair Care",
-        description:
-          "Elevate your style with our comprehensive range of hair services, where our talented hairstylist caters to your every haircare need, from cuts and colors to treatments and styling.",
+        description: "Elevate your style with our comprehensive range of hair services, where our talented hairstylist caters to your every haircare need, from cuts and colors to treatments and styling.",
         startingFrom: "$35",
         menuGroups: [
           {
@@ -91,8 +162,7 @@ export const translations = {
       {
         id: "massage",
         title: "Massage Therapy",
-        description:
-          "Experience pure bliss and rejuvenation with our selection of massages, tailored to provide you with ultimate relaxation and well-being.",
+        description: "Experience pure bliss and rejuvenation with our selection of massages, tailored to provide you with ultimate relaxation and well-being.",
         startingFrom: "$60",
         menuGroups: [
           {
@@ -110,8 +180,7 @@ export const translations = {
       {
         id: "skincare",
         title: "Skin Care",
-        description:
-          "Reveal your skin's true potential with our skin care services, designed to nurture and refresh your complexion and leave you feeling refreshed and rejuvenated.",
+        description: "Reveal your skin's true potential with our skin care services, designed to nurture and refresh your complexion and leave you feeling refreshed and rejuvenated.",
         startingFrom: "$70",
         menuGroups: [
           {
@@ -131,8 +200,7 @@ export const translations = {
       {
         id: "laser",
         title: "Laser Hair Removal",
-        description:
-          "Unveil the beauty and confidence of silky-smooth skin with our laser hair removal services, offering a lasting solution to unwanted hair growth.",
+        description: "Unveil the beauty and confidence of silky-smooth skin with our laser hair removal services, offering a lasting solution to unwanted hair growth.",
         startingFrom: "$29",
         menuGroups: [
           {
@@ -174,8 +242,7 @@ export const translations = {
       {
         id: "eyebrows",
         title: "Eyebrows & Eyelashes",
-        description:
-          "Enhance your natural allure with our eyebrow and eyelash services, dedicated to shaping and enhancing your eyes.",
+        description: "Enhance your natural allure with our eyebrow and eyelash services, dedicated to shaping and enhancing your eyes.",
         startingFrom: "$50",
         menuGroups: [
           {
@@ -190,8 +257,7 @@ export const translations = {
       {
         id: "nails",
         title: "Nail Care",
-        description:
-          "Revitalize your nails with our manicure services, promising a touch of elegance and perfection.",
+        description: "Revitalize your nails with our manicure services, promising a touch of elegance and perfection.",
         startingFrom: "$30",
         menuGroups: [
           {
@@ -209,10 +275,12 @@ export const translations = {
   },
   fr: {
     nav: {
+      home: "Accueil",
+      gallery: "Galerie",
       about: "À propos",
       services: "Services",
-      pricing: "Tarifs",
       contact: "Contact",
+      book: "Réserver",
     },
     hero: {
       heading1: "Un sanctuaire pour votre",
@@ -242,12 +310,82 @@ export const translations = {
       button: "Prendre rendez-vous",
     },
     footer: "Tous droits réservés.",
+    pages: {
+      gallery: {
+        hero: "Galerie",
+        sub: "Un aperçu de votre sanctuaire — des espaces conçus pour la sérénité, la beauté et le renouveau.",
+        categories: ["Tout", "Naturopathie", "Soins capillaires", "Massage", "Soins de la peau", "Laser", "Ongles"],
+      },
+      about: {
+        hero: "Notre histoire",
+        heroSub: "Un espace né d'une passion, bâti sur le soin.",
+        storyEyebrow: "Qui nous sommes",
+        storyHeading: "Be Well with Inas",
+        storyBody: "Be Well with Inas Medi-Spa est né d'une conviction profonde que le vrai bien-être est holistique — il touche le corps, l'esprit et l'âme. Fondé par Inas Alshanaa, naturopathe certifiée, le spa est un lieu où les techniques modernes et la sagesse naturelle se rencontrent en parfaite harmonie.",
+        inasBio: "Inas, propriétaire passionnée et praticienne principale, est certifiée en naturopathie et apporte trois ans de pratique dédiée à chaque client qu'elle sert. Sa philosophie est simple : écouter profondément, traiter avec intention, et célébrer chaque étape du parcours de bien-être.",
+        instagramLabel: "Suivre Inas",
+        valuesHeading: "Ce qui nous guide",
+        values: [
+          { title: "Soins holistiques", body: "Nous traitons la personne dans son ensemble, pas seulement le symptôme. Chaque service est conçu pour nourrir le corps, l'esprit et l'âme." },
+          { title: "La nature en premier", body: "Ancrés dans les principes naturopathiques, nous privilégions des approches douces et naturelles pour la santé et la beauté." },
+          { title: "Une touche personnalisée", body: "Chaque client est unique. Nous prenons le temps de comprendre vos besoins spécifiques et de créer des expériences adaptées." },
+          { title: "Un espace de calme", body: "Dès votre entrée, l'environnement est conçu pour vous aider à souffler, lâcher prise et simplement être." },
+        ],
+        missionEyebrow: "Notre mission",
+        missionQuote: "Aider chaque client à se sentir bien dans sa peau — rayonnant, restauré et profondément en bonne santé.",
+      },
+      contact: {
+        hero: "Contactez-nous",
+        heroSub: "Nous serions ravis de vous entendre. Écrivez-nous et nous vous répondrons dans les plus brefs délais.",
+        infoHeading: "Nous trouver",
+        address: "Montréal, QC, Canada",
+        phone: "À ajouter",
+        email: "À ajouter",
+        hoursHeading: "Horaires",
+        hours: [
+          { day: "Lundi – Vendredi", time: "9 h – 19 h" },
+          { day: "Samedi", time: "9 h – 17 h" },
+          { day: "Dimanche", time: "Fermé" },
+        ],
+        formHeading: "Envoyer un message",
+        fields: {
+          name: "Nom complet",
+          email: "Adresse courriel",
+          phone: "Numéro de téléphone",
+          message: "Votre message",
+          submit: "Envoyer le message",
+        },
+        success: "Merci ! Nous vous contacterons bientôt.",
+        followUs: "Suivez-nous",
+      },
+      book: {
+        hero: "Prendre rendez-vous",
+        heroSub: "Choisissez votre service et nous confirmerons votre rendez-vous dans les 24 heures.",
+        fields: {
+          name: "Nom complet",
+          email: "Adresse courriel",
+          phone: "Numéro de téléphone",
+          service: "Service souhaité",
+          servicePlaceholder: "Sélectionnez un service",
+          date: "Date souhaitée",
+          time: "Heure souhaitée",
+          timePlaceholder: "Sélectionnez une heure",
+          message: "Notes supplémentaires (facultatif)",
+          submit: "Demander un rendez-vous",
+        },
+        timeSlots: ["9 h 00", "10 h 00", "11 h 00", "12 h 00", "13 h 00", "14 h 00", "15 h 00", "16 h 00", "17 h 00", "18 h 00"],
+        success: {
+          heading: "Demande reçue !",
+          body: "Merci d'avoir réservé avec nous. Nous confirmerons votre rendez-vous par téléphone ou courriel dans les 24 heures.",
+          again: "Faire une autre réservation",
+        },
+      },
+    },
     services: [
       {
         id: "naturopathic",
         title: "Soins naturopathiques",
-        description:
-          "Découvrez l'approche holistique du bien-être avec nos services naturopathiques, où des soins personnalisés et des remèdes naturels se combinent pour favoriser votre santé globale.",
+        description: "Découvrez l'approche holistique du bien-être avec nos services naturopathiques, où des soins personnalisés et des remèdes naturels se combinent pour favoriser votre santé globale.",
         startingFrom: "$75",
         bio: {
           text: "Inas, la propriétaire passionnée du Medi-Spa Be Well with Inas, est une naturopathe certifiée avec trois ans d'expérience. Elle trouve sa joie à accompagner les gens dans leur parcours vers le bien-être. Son engagement sincère envers la santé holistique se ressent dans chacun de ses soins.",
@@ -266,8 +404,7 @@ export const translations = {
       {
         id: "haircare",
         title: "Soins capillaires",
-        description:
-          "Sublimez votre style avec notre gamme complète de services capillaires, où notre coiffeur talentueux prend soin de chacun de vos besoins, des coupes et colorations aux traitements et coiffures.",
+        description: "Sublimez votre style avec notre gamme complète de services capillaires, où notre coiffeur talentueux prend soin de chacun de vos besoins, des coupes et colorations aux traitements et coiffures.",
         startingFrom: "$35",
         menuGroups: [
           {
@@ -295,8 +432,7 @@ export const translations = {
       {
         id: "massage",
         title: "Massothérapie",
-        description:
-          "Vivez la sérénité et le rajeunissement grâce à nos massages sélectionnés, conçus pour vous offrir une relaxation et un bien-être ultimes.",
+        description: "Vivez la sérénité et le rajeunissement grâce à nos massages sélectionnés, conçus pour vous offrir une relaxation et un bien-être ultimes.",
         startingFrom: "$60",
         menuGroups: [
           {
@@ -314,8 +450,7 @@ export const translations = {
       {
         id: "skincare",
         title: "Soins de la peau",
-        description:
-          "Révélez le vrai potentiel de votre peau avec nos soins cutanés, conçus pour nourrir et rafraîchir votre teint et vous laisser revitalisé(e).",
+        description: "Révélez le vrai potentiel de votre peau avec nos soins cutanés, conçus pour nourrir et rafraîchir votre teint et vous laisser revitalisé(e).",
         startingFrom: "$70",
         menuGroups: [
           {
@@ -335,8 +470,7 @@ export const translations = {
       {
         id: "laser",
         title: "Épilation au laser",
-        description:
-          "Découvrez la beauté et la confiance d'une peau douce et soyeuse avec nos services d'épilation au laser, offrant une solution durable aux poils indésirables.",
+        description: "Découvrez la beauté et la confiance d'une peau douce et soyeuse avec nos services d'épilation au laser, offrant une solution durable aux poils indésirables.",
         startingFrom: "$29",
         menuGroups: [
           {
@@ -378,8 +512,7 @@ export const translations = {
       {
         id: "eyebrows",
         title: "Sourcils & Cils",
-        description:
-          "Mettez en valeur votre allure naturelle avec nos services de sourcils et de cils, dédiés à mettre en forme et sublimer votre regard.",
+        description: "Mettez en valeur votre allure naturelle avec nos services de sourcils et de cils, dédiés à mettre en forme et sublimer votre regard.",
         startingFrom: "$50",
         menuGroups: [
           {
@@ -394,8 +527,7 @@ export const translations = {
       {
         id: "nails",
         title: "Soins des ongles",
-        description:
-          "Revitalisez vos ongles avec nos services de manucure, promettant une touche d'élégance et de perfection.",
+        description: "Revitalisez vos ongles avec nos services de manucure, promettant une touche d'élégance et de perfection.",
         startingFrom: "$30",
         menuGroups: [
           {
