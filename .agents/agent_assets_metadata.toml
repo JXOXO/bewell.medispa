@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "sqhtbOzXUyV3McLpCcWQK"
+uri = "file://artifacts/wellness-shop/public/hero.png"
+type = "image"
+title = "Serene wellness spa hero interior"
+
+[[generated]]
+id = "JCGMQUeOLAzMdnh5wqLEg"
+uri = "file://artifacts/wellness-shop/public/massage.png"
+type = "image"
+title = "Massage therapy hands on skin"
+
+[[generated]]
+id = "cPVbM_MQhE_WhnI68ZmAs"
+uri = "file://artifacts/wellness-shop/public/skincare.png"
+type = "image"
+title = "Fresh botanical skincare ingredients"
+
+[[generated]]
+id = "4loKzlZbSUL2v5a157GiQ"
+uri = "file://artifacts/wellness-shop/public/interior.png"
+type = "image"
+title = "Warm terracotta spa interior detail"
