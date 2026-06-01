@@ -52,8 +52,8 @@ export default function Home() {
     <div className="min-h-screen bg-background font-sans text-foreground selection:bg-primary/20">
 
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-5 md:px-12 flex justify-between items-center">
-        <div className="font-serif text-2xl tracking-tight text-foreground drop-shadow-sm">
+      <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-5 md:px-12 flex justify-between items-center bg-background/80 backdrop-blur-md border-b border-border/40">
+        <div className="font-serif text-2xl tracking-tight text-foreground">
           Wellness Shop
         </div>
         <div className="flex items-center gap-6">
@@ -103,8 +103,7 @@ export default function Home() {
             alt="Serene wellness spa interior"
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-background/30 backdrop-blur-[2px]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/10" />
         </div>
 
         <div className="relative z-10 max-w-4xl">
@@ -133,7 +132,7 @@ export default function Home() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.35 }}
-                className="text-lg md:text-xl max-w-xl text-foreground/80 mb-10 leading-relaxed font-light"
+                className="text-lg md:text-xl max-w-xl text-foreground/75 mb-10 leading-relaxed font-light"
               >
                 {t.hero.sub}
               </motion.p>
@@ -141,7 +140,7 @@ export default function Home() {
             <a
               href="#services"
               data-testid="link-explore-services"
-              className="group inline-flex items-center gap-3 border-b border-foreground pb-2 text-sm uppercase tracking-widest hover:text-primary hover:border-primary transition-colors duration-300"
+              className="group inline-flex items-center gap-3 border-b-2 border-primary pb-2 text-sm uppercase tracking-widest text-primary hover:text-foreground hover:border-foreground transition-colors duration-300 font-medium"
             >
               {t.hero.cta}
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
