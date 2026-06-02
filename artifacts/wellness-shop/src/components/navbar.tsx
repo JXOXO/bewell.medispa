@@ -21,7 +21,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/85 backdrop-blur-md border-b border-border/40" data-testid="navbar">
       <div className="px-6 md:px-12 py-4 flex justify-between items-center max-w-7xl mx-auto">
         <Link href="/" className="font-serif text-2xl tracking-tight text-foreground hover:text-primary transition-colors">
-          Wellness Shop
+          Medi Spa
         </Link>
 
         {/* Desktop */}

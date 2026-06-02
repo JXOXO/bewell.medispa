@@ -68,7 +68,7 @@ export default function Home() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.3 }}
-                className="text-xs uppercase tracking-widest text-primary mb-5 font-medium"
+                className="text-xs uppercase tracking-widest text-white/95 mb-5 font-semibold drop-shadow-md"
               >
                 Be Well with Inas Medi-Spa
               </motion.p>
